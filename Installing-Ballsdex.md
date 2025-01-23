@@ -128,9 +128,9 @@ about:
   terms-of-service: https://gist.github.com/laggron42/52ae099c55c6ee1320a260b0a3ecac4e
   privacy-policy: https://gist.github.com/laggron42/1eaa122013120cdfcc6d27f9485fe0bf
 
-  postgres_url:
+postgres_url:
 
-  redis_url:
+redis_url:
 
 # override the name "countryballs" in the bot
 collectible-name: countryball
