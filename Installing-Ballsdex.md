@@ -40,7 +40,6 @@ A folder named `BallsDex-DiscordBot` should have appeared. If not, right-click a
 A folder named `BallsDex-DiscordBot` should have appeared.
 
 # 4. Installing the bot
-## Without Docker
 
 1. Install [PostgreSQL](https://www.postgresql.org/download/) and turn the server on.
    - You must create a user and a database. You can use the command line tools or use a GUI like [pgAdmin](https://www.pgadmin.org/).
@@ -129,9 +128,9 @@ about:
   terms-of-service: https://gist.github.com/laggron42/52ae099c55c6ee1320a260b0a3ecac4e
   privacy-policy: https://gist.github.com/laggron42/1eaa122013120cdfcc6d27f9485fe0bf
 
-postgres_url:
+  postgres_url:
 
-redis_url:
+  redis_url:
 
 # override the name "countryballs" in the bot
 collectible-name: countryball
