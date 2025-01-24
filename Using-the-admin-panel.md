@@ -24,16 +24,16 @@ To create your first countryballs, go to the "Ball" tab, then click the "Create"
 
 Let's go fill the values
 
-- `Country` is the name of your countryball
-- `Short name` can be used when the base name is too long for displaying in the card, providing a shorter alternative
-- `Catch names` is for providing alternative catch names for your countryball, may it be for translation or other purposes. You can input your different names separated by semicolons (`;`). **Don't put spaces between semicolons**
+- `Country` is the name of your countryball.
+- `Short name` can be used when the base name is too long for displaying in the card, providing a shorter alternative.
+- `Catch names` is for providing alternative catch names for your countryball, may it be for translation or other purposes. You can input your different names separated by semicolons (`;`). **Don't put spaces between semicolons.**
 
   > Your catch names will all be lowercased after saving, this is normal.
 
-- `Regime` defines the image background
-- `Economy` defines the logo at the top right corner
-- `Health` is the base health stat. This stat will vary from -20% to +20% when caught, defined randomly
-- `Attack` is the base attack stat. This stat will vary from -20% to +20% when caught, defined randomly
+- `Regime` defines the image background.
+- `Economy` defines the logo at the top right corner.
+- `Health` is the base health stat. This stat will vary from -20% to +20% when caught, defined randomly.
+- `Attack` is the base attack stat. This stat will vary from -20% to +20% when caught, defined randomly.
 - `Rarity` defines how rare is this countryball in the spawn algorithm. A value closer to 0 means more rare. A rarity equal to 0 means it cannot spawn.
 
   > While not required, it's a good practice to only set rarities between 0 and 1, 1 being the most common and 0 the most rare.
@@ -57,11 +57,11 @@ Let's go fill the values
 
      ![image](https://user-images.githubusercontent.com/23153234/227786144-e443100a-d1f5-423c-87c1-cdc4df815647.png)
 
-- `Wild card` is the image used when a countryball spawns in the wild
-- `Collection card` is the image used inside the cards (`/balls list` or `/balls info`)
-- `Image credits` is a little sentence added for crediting the author of the artwords in the corner of the card
-- `Capacity name` is the title in the middle of the card
-- `Capacity description` is the smaller text beneath the title
+- `Wild card` is the image used when a countryball spawns in the wild.
+- `Collection card` is the image used inside the cards (`/balls list` or `/balls info`).
+- `Image credits` is a little sentence added for crediting the author of the artwords in the corner of the card.
+- `Capacity name` is the title in the middle of the card.
+- `Capacity description` is the smaller text beneath the title.
 
 Now click `save`, you just added your first countryball!
 
@@ -85,11 +85,11 @@ There is a way to add ephemeral backgrounds to the cards. Think about spooky cou
 
 ## How to create ephemeral events (spooky or winter countryballs from Ballsdex)
 
-1. Go to the special events tab
-2. Click to create an event
-3. Choose a name
-4. Choose a catch phrase, aka a phrase added when someone caught a countryball with that event applied
-5. Choose the starting and ending dates of the event
+1. Go to the special events tab.
+2. Click to create an event.
+3. Choose a name.
+4. Choose a catch phrase, aka a phrase added when someone caught a countryball with that event applied.
+5. Choose the starting and ending dates of the event.
 6. Define how rare it will be to get this special background. 0 means no one will get it, and 1 completely overrides the vanilla theme. 0.5 will be 50/50 between vanilla and your custom background.
 7. Add your custom background for each regime. If you're lazy, just use the same one for all fields.
 8. **Run `b.reloadcache` to make the bot refresh its internal list!** This should be done each time you edit events.
@@ -98,10 +98,10 @@ There is a way to add ephemeral backgrounds to the cards. Think about spooky cou
 
 We also have boss backgrounds, and a special reichtangle background for Ballsdex. These are just special events tricked so that they never happen.
 
-1. Create an event like described above
-2. Set a rarity of 0
+1. Create an event like described above.
+2. Set a rarity of 0.
 3. Optional but why not: Define absurd dates that will never be reached, like Jan 1st 1970. *This can actually increase performance.*
-4. Give the countryball using `/admin give`
+4. Give the countryball using `/admin give`.
 
 # How to share access to the dashboard
 
