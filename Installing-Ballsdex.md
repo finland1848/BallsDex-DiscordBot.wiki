@@ -68,13 +68,13 @@ Open the new `config.yml` file with the editor of your choice. I recommend using
 
 2. The `about` section defines a few traits of the `/about` command. Feel free to change the `description` and the `discord-invite`.
 
-3. You can change `collectible-name` which will replace the word `countryball` in the bot. For instance if you set "rock", the bot will say "A wild rock spawned!" 
+3. You can change `collectible-name` which will replace the word `countryball` in the bot. For instance if you set "rock", the bot will say "A wild rock spawned!" .
 
 4. `bot-name` is used in various places like `/about` or `/balls completion`.
 
 5. The `admin` section configures the `/admin` command. This command is only enabled in specific servers for specific roles.
 
-   1. `guild-ids` is for the servers where you want to enable the `/admin` command. Copy the IDs of the servers you want, and paste them
+   1. `guild-ids` is for the servers where you want to enable the `/admin` command. Copy the IDs of the servers you want, and paste them.
 
    2. `root-role-ids` is for the roles IDs which will get **full** access to the `/admin` command, granting the ability to spawn or give balls and control blacklist.
 
@@ -85,7 +85,7 @@ Open the new `config.yml` file with the editor of your choice. I recommend using
 >
 > To obtain an ID, [enable developer mode](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) and right click a server or a role, then select "Copy ID".
 >
-> If you have just one ID, put it like this (for instance guild IDs)
+> If you have just one ID, put it like this (for instance guild IDs).
 > ```yaml
 > guild-ids:
 >   - 1049118743101452329
@@ -195,12 +195,11 @@ owners:
 Now we should be ready for the next part.
 
 # 6. Run the bot
-1. Open a command prompt and navigate to the bot's folder
-   - **Windows:** Open the folder, then in the explorer's navigation bar, write "powershell"
-   - **macOS/Linux:** Open the terminal and use `cd <folder>` to navigate (for instance `cd Desktop/BallsDex-DiscordBot`)
-2. Run `poetry shell`
-3. Put the `postgres_url`so that it points to your PostgreSQL server in this format: `postgres://user:password@localhost:5432/database` in the config.yml. Just like the discord-token in the 5th step.
-4. You can add the `redis_url`so that it points to your Redis server in this format: `redis://ip/` in the config.yml. Just like the discord-token in the 5th step (for instance `redis://127.0.0.1/`).
+1. Open a command prompt and navigate to the bot's folder.
+   - **Windows:** Open the folder, then in the explorer's navigation bar, write "powershell".
+   - **macOS/Linux:** Open the terminal and use `cd <folder>` to navigate (for instance `cd Desktop/BallsDex-DiscordBot`).
+2. Put the `postgres_url`so that it points to your PostgreSQL server in this format: `postgres://user:password@localhost:5432/database` in the config.yml. Just like the discord-token in the 5th step.
+3. You can add the `redis_url`so that it points to your Redis server in this format: `redis://ip/` in the config.yml. Just like the discord-token in the 5th step (for instance `redis://127.0.0.1/`).
 4. Start the bot with `python3 -m ballsdex`.
    - You can look for additional starting options by running `python -m ballsdex -h`, there's a full CLI available!
 5. In another terminal, repeat steps 1 to 4 and start the admin panel with `python -m uvicorn ballsdex.core.admin:_app`
