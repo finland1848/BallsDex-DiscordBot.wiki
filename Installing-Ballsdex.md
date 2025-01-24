@@ -202,4 +202,4 @@ Now we should be ready for the next part.
 3. You can add the `redis_url`so that it points to your Redis server in this format: `redis://ip/` in the config.yml. Just like the discord-token in the 5th step (for instance `redis://127.0.0.1/`).
 4. Start the bot with `python3 -m ballsdex`.
    - You can look for additional starting options by running `python -m ballsdex -h`, there's a full CLI available!
-5. In another terminal, repeat steps 1 to 4 and start the admin panel with `python -m uvicorn ballsdex.core.admin:_app`
+5. In another terminal, repeat steps 1 to 3 and start the admin panel with `python -m uvicorn ballsdex.core.admin:_app`
