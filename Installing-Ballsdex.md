@@ -23,7 +23,7 @@ Once this is configured, you also **need to enable message content intent**. Go 
 
 2. Paste the following command:
    ```
-   git clone https://github.com/japan184/BallsDex-DiscordBot.git
+   git clone https://github.com/russia1848/BallsDex-DiscordBot.git
    ```
 
 A folder named `BallsDex-DiscordBot` should have appeared. If not, right-click and hit "Refresh".
@@ -34,7 +34,7 @@ A folder named `BallsDex-DiscordBot` should have appeared. If not, right-click a
 
 2. Paste the following command:
    ```
-   git clone https://github.com/japan184/BallsDex-DiscordBot.git
+   git clone https://github.com/russia1848/BallsDex-DiscordBot.git
    ```
 
 A folder named `BallsDex-DiscordBot` should have appeared.
