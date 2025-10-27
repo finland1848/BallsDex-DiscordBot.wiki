@@ -43,7 +43,6 @@ A folder named `BallsDex-DiscordBot` should have appeared.
 
 1. Install [PostgreSQL](https://www.postgresql.org/download/) and turn the server on.
    - You must create a user and a database. You can use the command line tools or use a GUI like [pgAdmin](https://www.pgadmin.org/).
-2. Install [Redis](https://github.com/zkteco-home/redis-windows/releases/tag/7.4.0) and turn the server on.
 2. Install [Python 3.13](https://www.python.org/downloads/) at least.
 3. Open a command prompt and navigate to the bot's folder.
    - **Windows:** Open the folder, then in the explorer's navigation bar, write "powershell".
